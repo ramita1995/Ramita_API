@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hello Weather</title>
+
+        <!-- google font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+        <!-- css -->
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+
+    <body>
+        <div class="weather-card">
+            <h1>Hello Weather</h1>
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter city">
+                <button id="searchBtn">🔍</button>
+            </div>
+
+            <div class="quick-select">
+                <button class="city-btn" data-city="Toronto">Toronto</button>
+                <button class="city-btn" data-city="Bangkok">Bangkok</button>
+                <button class="city-btn" data-city="Tokyo">Tokyo</button>
+                <button class="city-btn" data-city="Vancouver">Vancouver</button>
+            </div>
+
+            <div id="welcome">
+                <div class="welcome-icon">🌤️</div>         
+                <h2>Welcome!</h2>      
+                <p>Search for a city to see the current weather.</p>          
+            </div>
+            <p id="errorMessage"></p>
+
+            <div id="weatherResult">
+                <div class="weather-main-layout">
+                    <div class="left-weather">
+                        <img id="weatherIcon">
+                        <h2 id="temperature"></h2>
+                        <p><span>Feel Like: </span><span id="feelsLike"></span></p>
+                    </div>
+            
+                    <div class="right-weather">
+                        <h2 id="cityName"></h2>
+                        <p id="condition"></p>
+                        <p id="date"></p>
+                    </div>
+                </div>
+            
+            <div class="weather-details">
+                <div>
+                    <p id="humidity"></p>
+                    <span>Humidity</span>
+                </div>
+            
+                <div>
+                    <p id="wind"></p>
+                    <span>Wind Speed</span>
+                </div>
+            </div>
+        </div>
+
+    <!-- js -->
+    <script src="./assets/js/script.js"></script>    
+    </body>
+</html>
